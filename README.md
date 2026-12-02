@@ -33,4 +33,4 @@
 
   ---
 
-  **🎨 Meu portifólio -** https://alicefilgueiras.github.io/portifolio/
+  **🎨 Meu portifólio -** https://alicefilgueiras.github.io/portfolio/
