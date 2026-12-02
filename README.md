@@ -1,4 +1,4 @@
-# Portifólio
+# Portfólio
 
 
 ## 📌 Sobre o Portfólio
